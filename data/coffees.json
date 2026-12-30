@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Espresso",
+    "description": "A bold, concentrated shot with rich crema and a smooth finish.",
+    "votes": 0
+  },
+  {
+    "id": 2,
+    "name": "Cappuccino",
+    "description": "A balanced blend of espresso, steamed milk and airy foam.",
+    "votes": 0
+  },
+  {
+    "id": 3,
+    "name": "Caff\u00e8 Latte",
+    "description": "A mellow espresso drink with silky steamed milk.",
+    "votes": 0
+  },
+  {
+    "id": 4,
+    "name": "Americano",
+    "description": "Espresso softened with hot water for a clean, rich cup.",
+    "votes": 0
+  },
+  {
+    "id": 5,
+    "name": "Mocha",
+    "description": "A comforting mix of espresso, chocolate and steamed milk.",
+    "votes": 0
+  },
+  {
+    "id": 6,
+    "name": "Caramel Macchiato",
+    "description": "Espresso and milk finished with a sweet caramel drizzle.",
+    "votes": 0
+  },
+  {
+    "id": 7,
+    "name": "Flat White",
+    "description": "Velvety microfoam meets a strong double espresso.",
+    "votes": 0
+  },
+  {
+    "id": 8,
+    "name": "Cold Brew",
+    "description": "Slow-steeped coffee served chilled and naturally smooth.",
+    "votes": 0
+  },
+  {
+    "id": 9,
+    "name": "Vanilla Latte",
+    "description": "A creamy latte with a gentle hint of vanilla.",
+    "votes": 0
+  },
+  {
+    "id": 10,
+    "name": "Hazelnut Coffee",
+    "description": "Aromatic coffee with warm, nutty hazelnut notes.",
+    "votes": 0
+  },
+  {
+    "id": 11,
+    "name": "Irish Cream Coffee",
+    "description": "A smooth coffee blend with a sweet cream-inspired flavour.",
+    "votes": 0
+  },
+  {
+    "id": 12,
+    "name": "Iced Mocha",
+    "description": "Chilled espresso, milk and chocolate over ice.",
+    "votes": 0
+  }
+]

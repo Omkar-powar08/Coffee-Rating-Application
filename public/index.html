@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover and vote for your favourite coffee blends.">
+  <title>Coffee Rating Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav><a class="brand" href="/">☕ BrewVote</a><span>Find your favourite blend</span></nav>
+    <div class="hero-copy">
+      <p class="eyebrow">THE COMMUNITY COFFEE BOARD</p>
+      <h1>Every cup has a story.<br><span>Give yours a vote.</span></h1>
+      <p>Explore the blends, vote for the coffee you love, and see what the community is enjoying.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-heading">
+      <div><p class="eyebrow">THE COLLECTION</p><h2>Choose your coffee</h2></div>
+      <p id="status" class="status" aria-live="polite">Loading coffees…</p>
+    </section>
+    <section id="coffee-grid" class="coffee-grid" aria-label="Coffee blends"></section>
+
+    <section class="leaderboard-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">COMMUNITY FAVOURITES</p><h2>Top-rated coffees</h2></div>
+        <span class="live-label"><span></span> Live standings</span>
+      </div>
+      <div id="leaderboard" class="leaderboard"></div>
+    </section>
+  </main>
+  <footer>Made for coffee lovers. One vote at a time. ☕</footer>
+  <script src="app.js"></script>
+</body>
+</html>
